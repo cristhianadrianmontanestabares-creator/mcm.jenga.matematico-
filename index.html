@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Múltiplos en Equilibrio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background-color: #fff8e1;
+      background-image: linear-gradient(45deg, #fffde7 25%, transparent 25%), 
+                        linear-gradient(-45deg, #fffde7 25%, transparent 25%),
+                        linear-gradient(45deg, transparent 75%, #fffde7 75%),
+                        linear-gradient(-45deg, transparent 75%, #fffde7 75%);
+      background-size: 40px 40px;
+      background-position: 0 0, 0 20px, 20px -20px, -20px 0px;
+      color: #333;
+    }
+    header {
+      background-color: #f06292;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      position: relative;
+    }
+    header img {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      width: 120px;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      background-color: #fff;
+      padding: 10px;
+    }
+    nav button {
+      margin: 5px;
+      padding: 10px 20px;
+      background-color: #4caf50;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background-color 0.3s;
+    }
+    nav button:hover {
+      background-color: #388e3c;
+    }
+    section {
+      padding: 20px;
+      margin: 20px;
+      background-color: #fffde7;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #d81b60;
+    }
+    .jenga-img {
+      display: block;
+      margin: 20px auto;
+      max-width: 250px;
+    }
+  </style>
+  <script>
+    function mostrarSeccion(id) {
+      const secciones = document.querySelectorAll('section');
+      secciones.forEach(sec => sec.style.display = 'none');
+      document.getElementById(id).style.display = 'block';
+    }
+    window.onload = () => mostrarSeccion('inicio');
+  </script>
+</head>
+<body>
+  <header>
+    <img src="/attachments/As5rayN9sSbhnDiUSEqan.jpeg" alt="Mascota Ratón Educativo">
+    <h1>Múltiplos en Equilibrio</h1>
+  </header>
+
+  <nav>
+    <button onclick="mostrarSeccion('inicio')">INICIO</button>
+    <button onclick="mostrarSeccion('integrantes')">INTEGRANTES</button>
+    <button onclick="mostrarSeccion('nivel')">¿NIVEL EDUCATIVO?</button>
+    <button onclick="mostrarSeccion('pensamiento')">PENSAMIENTO MATEMÁTICO</button>
+    <button onclick="mostrarSeccion('objetivos')">OBJETIVOS</button>
+    <button onclick="mostrarSeccion('estructura')">ESTRUCTURA FÍSICA</button>
+  </nav>
+
+  <section id="inicio">
+    <h2>Nombre del Juego</h2>
+    <p><strong>Múltiplos en Equilibrio</strong> combina dos ideas centrales: los múltiplos y el equilibrio. El juego está diseñado para trabajar el concepto de Mínimo Común Múltiplo (MCM) de forma divertida, usando la dinámica del Jenga para representar el balance físico y mental que requiere el aprendizaje.</p>
+  </section>
+
+  <section id="integrantes" style="display:none;">
+    <h2>Integrantes</h2>
+    <ul>
+      <li>Helen Saray Zuluaga Rodrígues</li>
+      <li>Angie Katherine Navarro Marín</li>
+      <li>Gabriela Alejo Blanco</li>
+      <li>Cristhian Adrián Montañez Tabares</li>
+    </ul>
+  </section>
+
+  <section id="nivel" style="display:none;">
+    <h2>¿Nivel Educativo al que va dirigido?</h2>
+    <p>El Jenga del MCM está dirigido a estudiantes de sexto y séptimo grado. A través del juego, se fortalece el aprendizaje del MCM, se promueve el pensamiento lógico, el trabajo en equipo y la resolución de problemas, haciendo que las matemáticas sean accesibles y significativas.</p>
+  </section>
+
+  <section id="pensamiento" style="display:none;">
+    <h2>Pensamiento Matemático</h2>
+    <ul>
+      <li><strong>Pensamiento numérico:</strong> Cálculo de múltiplos y divisores.</li>
+      <li><strong>Pensamiento variacional:</strong> Identificación de patrones y regularidades.</li>
+      <li><strong>Pensamiento aleatorio:</strong> Elección de tarjetas al azar.</li>
+    </ul>
+  </section>
+
+  <section id="objetivos" style="display:none;">
+    <h2>Objetivos</h2>
+    <p><strong>Objetivo general:</strong> Favorecer el aprendizaje del MCM mediante una dinámica lúdica.</p>
+    <p><strong>Objetivos específicos:</strong></p>
+    <ol>
+      <li>Diseñar actividades basadas en el cálculo del MCM.</li>
+      <li>Promover el razonamiento lógico y la resolución de problemas.</li>
+      <li>Fomentar la colaboración y el aprendizaje significativo.</li>
+    </ol>
+  </section>
+
+  <section id="estructura" style="display:none;">
+    <h2>Estructura Física</h2>
+    <p><strong>Materiales:</strong></p>
+    <ul>
+      <li>54 piezas de madera numeradas con resultados de MCM.</li>
+      <li>Tarjetas laminadas con problemas matemáticos.</li>
+      <li>Manual de instrucciones y reglas.</li>
+    </ul>
+    <p><strong>Reglas del juego:</strong></p>
+    <ol>
+      <li>Armar la torre de Jenga.</li>
+      <li>Tomar una carta con un problema.</li>
+      <li>Calcular el MCM de los números.</li>
+      <li>Buscar y retirar el bloque con ese número.</li>
+      <li>El equipo con más aciertos gana si la torre cae.</li>
+    </ol>
+    <img src="/attachments/KnaNH99XKDDKDDh8b9fUH.jpeg" alt="Ejemplo Jenga" class="jenga-img">
+  </section>
+</body>
+</html>
